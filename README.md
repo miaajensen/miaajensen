@@ -8,7 +8,10 @@ I am currently a senior at Belmont Abbey College, competing and captain on the t
 • SQLite and databases   
 • Java   
 • GitHub  
-• React
+• React  
+• Docker  
+• GCP
+
 
 #### 🔆 **Current Goals**  
 ~ I want to find an internship in either web design or frontend developing 
